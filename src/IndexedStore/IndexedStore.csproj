@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <RootNamespace>IndexedStore</RootNamespace>
+    <AssemblyName>IndexedStore</AssemblyName>
+    <PackageId>IndexedStore</PackageId>
+    <Version>1.0.0</Version>
+    <Description>Immutable, snapshot-safe in-memory indexed store with PLC-style cyclic loop patterns.</Description>
+  </PropertyGroup>
+
+
+</Project>
